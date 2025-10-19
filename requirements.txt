@@ -1,0 +1,8 @@
+beautifulsoup4
+lxml
+pydantic
+numpy
+pandas
+pydantic[email]
+spacy
+gliner
